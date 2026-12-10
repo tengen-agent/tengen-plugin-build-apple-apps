@@ -1,0 +1,37 @@
+{
+	"name": "@tengen-agent/tengen-plugin-build-apple-apps",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "vite build",
+		"check": "tsc --noEmit",
+		"test": "vitest run",
+		"dev": "tengen-plugin dev",
+		"pack": "tengen-plugin pack",
+		"validate": "tengen-plugin validate",
+		"docs": "tengen-plugin-cli docs",
+		"install:tengen": "vite build && tengen-plugin pack && tengen-plugin-cli add ."
+	},
+	"devDependencies": {
+		"@tailwindcss/vite": "^4.1.12",
+		"@types/node": "^22.10.5",
+		"@types/react": "^19.1.1",
+		"@types/react-dom": "^19.1.1",
+		"@tengen-agent/plugin-cli": "^0.1.0",
+		"@tengen-agent/plugin-sdk": "^0.1.0",
+		"@tengen-agent/plugin-vite": "^0.1.0",
+		"happy-dom": "^20.11.1",
+		"react": "19.1.1",
+		"react-dom": "19.1.1",
+		"tailwindcss": "^4.1.12",
+		"typescript": "^5.9.2",
+		"vite": "^7.1.7",
+		"vitest": "^3.2.4"
+	},
+	"license": "Apache-2.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/tengen-agent/tengen-plugin-build-apple-apps.git"
+	}
+}
