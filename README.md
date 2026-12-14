@@ -33,11 +33,11 @@ macOS 27.0.1 + Xcode 27.0 上 serve-sim 0.1.47 拿不到 Device Hub 进程号，
 ## 开发
 
 ```bash
-npm install
-npm run check
-npm test
-npm run build            # 本地预检；dist/ 与 release/ 不提交
-npm run install:tengen    # 打包并安装到正在运行的 Tengen
+pnpm install --frozen-lockfile
+pnpm run check
+pnpm run test
+pnpm run build            # 本地预检；dist/ 与 release/ 不提交
+pnpm run install:tengen    # 打包并安装到正在运行的 Tengen
 ```
 
 来源：自 Tengen 0.5.60 起从 Tengen 系统插件（`packages/plugins/presets/build-apple-apps`）迁出，插件 id 保持不变，
